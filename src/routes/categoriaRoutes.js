@@ -6,13 +6,13 @@ const validarId = require("../middlewares/validarId");
 
 const router = express.Router();
 
-// H01 - Lista como categorias
+// H07 - Listar todas as categorias
 router.get("/", categoriaController.listar);
-// H02 - Buscar categoria por ID
+// H07 - Buscar categoria por ID
 router.get("/:id", validarId, categoriaController.buscarPorId);
-// H03 - Cadastrar tarefa
+// H07 - Cadastrar nova categoria
 router.post("/", categoriaController.criar);
-// H04 - Apagar uma tarefa (DELETE)
+// H07 - Apagar uma categoria (DELETE)
 router.delete("/:id", validarId, categoriaController.deletar);
 
 module.exports = router;
