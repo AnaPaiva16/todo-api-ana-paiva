@@ -39,8 +39,9 @@ API REST desenvolvida com **Node.js**, **Express** e **MySQL** seguindo o padrã
 **1. Clone o repositório e acesse a pasta**
 
 ```bash
-git clone <https://github.com/AnaPaiva16/todo-api-ana-paiva>
-cd <todo-api-ana-paiva>
+git clone [https://github.com/AnaPaiva16/todo-api-ana-paiva](https://github.com/AnaPaiva16/todo-api-ana-paiva)
+cd todo-api-ana-paiva
+
 ```
 
 **2. Instale as dependências**
@@ -60,7 +61,9 @@ npm install
 
 ```bash
 npm run dev
+
 ```
+
 > *O terminal exibirá a mensagem `Conectado ao MySQL!` confirmando que tudo está funcionando.*
 
 **6. Rode os testes de conferência**
@@ -87,6 +90,8 @@ npm run conferir
 | `GET` | `/categorias` | Lista todas as categorias | `200` |
 | `GET` | `/categorias/:id` | Busca uma categoria específica pelo ID | `200` |
 | `POST` | `/categorias` | Cadastra uma nova categoria | `201` |
+| `PUT` | `/categorias/:id` | Atualiza uma categoria existente pelo ID (Bônus B2) | `200` |
+| `PATCH` | `/categorias/:id` | Atualiza parcialmente uma categoria pelo ID (Bônus B2) | `200` |
 | `DELETE` | `/categorias/:id` | Remove uma categoria pelo ID | `204` |
 
 ---
@@ -118,12 +123,12 @@ npm run conferir
 ## Testes e Placar (`npm run conferir`)
 
 * **Sprint 1:** 14 de 14 · **Bônus:** 2 de 5
-* **Sprint 2:** 14 de 14 · **Sprint 2 (Categorias):** 8 de 8 · **Bônus:** 2 de 5
+* **Sprint 2:** 14 de 14 · **Sprint 2 (Categorias):** 8 de 8 · **Bônus:** 5 de 5
 
 ---
 
 ## Reflexão Final
 
-- **O que aprendi:** _(preencher)_
-- **O que foi mais difícil:** _(preencher)_
-- **O que eu faria diferente:** _(preencher)_
+* **O que aprendi:** Aprendi a estruturar uma API REST utilizando o padrão MVC em Node.js com Express, além de integrar o MySQL com chaves estrangeiras (relacionamento entre Tarefas e Categorias) e implementar tratamento de erros customizados e bônus de atualização.
+* **O que foi mais difícil:** O mais desafiador foi lidar com os códigos de erro do banco de dados (como `ER_NO_REFERENCED_ROW_2` e `ER_ROW_IS_REFERENCED_2`) para retornar os status corretos para o cliente.
+* **O que eu faria diferente:** Eu planejaria os testes automatizados mais cedo no processo de desenvolvimento para validar as rotas conforme criasse cada história.
