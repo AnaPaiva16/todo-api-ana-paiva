@@ -24,6 +24,12 @@ function tratarErros(err, req, res, next) {
     return;
   }
 
+  // B3 - JSON mal escrito enviado pelo cliente
+  if (err.type === "entity.parse.failed") {
+    res.status(400).json({ erro: "O JSON enviado esta mal escrito" });
+    return;
+  }
+
   // Erro padrao (500) fora dos ifs
   res.status(500).json({ erro: "Erro interno no servidor" });
 }

@@ -12,8 +12,10 @@ router.get("/", categoriaController.listar);
 router.get("/:id", validarId, categoriaController.buscarPorId);
 // H07 - Cadastrar nova categoria
 router.post("/", categoriaController.criar);
-// B2 - Atualizar categoria (PUT ou PATCH)
+// B2 - Atualizar categoria (PUT)
 router.put("/:id", validarId, categoriaController.atualizar);
+// B2 - Atualizar categoria (PATCH)
+router.patch("/:id", validarId, categoriaController.atualizar);
 // H07 - Apagar uma categoria (DELETE)
 router.delete("/:id", validarId, categoriaController.deletar);
 

@@ -61,5 +61,6 @@ module.exports = {
   listar,
   buscarPorId,
   criar,
+  atualizar,
   deletar,
 };
