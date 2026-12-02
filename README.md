@@ -26,10 +26,10 @@ API REST desenvolvida com **Node.js**, **Express** e **MySQL** seguindo o padrã
 | Tecnologia | Uso | Versão |
 | :--- | :--- | :--- |
 | **Node.js** | Ambiente de execução JavaScript | 18+ |
-| **Express** | Criação do servidor HTTP e gerenciamento de rotas | ^5.2.1 |
-| **mysql2** | Conexão com o banco de dados MySQL (com Promises) | ^3.24.6 |
-| **dotenv** | Carregamento de variáveis de ambiente via `.env` | ^18.0.9 |
-| **nodemon** | Reinício automático do servidor em desenvolvimento | ^3.1.14 |
+| **Express** | Criação do servidor HTTP e gerenciamento de rotas | 5.2.1 |
+| **mysql2** | Conexão com o banco de dados MySQL (com Promises) | 3.24.6 |
+| **dotenv** | Carregamento de variáveis de ambiente via `.env` | 18.0.9 |
+| **nodemon** | Reinício automático do servidor em desenvolvimento | 3.1.14 |
 | **MySQL** | Banco de dados relacional (`todo_db`) | 8.0 |
 
 ---

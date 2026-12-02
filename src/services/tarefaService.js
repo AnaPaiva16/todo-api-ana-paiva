@@ -93,7 +93,7 @@ function validarTarefa(dados, completo) {
   return null;
 }
 
-module.exports = {
+module.exports = { 
   listarTarefas,
   buscarTarefaPorId,
   criarTarefa,

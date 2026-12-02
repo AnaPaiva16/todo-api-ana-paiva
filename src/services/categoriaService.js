@@ -22,7 +22,7 @@ async function criarCategoria(dados) {
   return await buscarCategoriaPorId(resultado.insertId);
 }
 async function deletarCategoria(id) {
-  const [resultado] = await db.query("DELETE FROM categorias WHERE id = ?", [
+  const [resultado] = await db.query("DELETE FROM categoria WHERE id = ?", [
     id,
   ]);
   return resultado.affectedRows > 0;
