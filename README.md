@@ -48,6 +48,7 @@ cd todo-api-ana-paiva
 
 ```bash
 npm install
+
 ```
 
 **3. Configure as variáveis de ambiente**
@@ -71,13 +72,14 @@ npm run dev
 
 ```bash
 npm run conferir
+
 ```
 
 ---
 
 ## Rotas da API (Endpoints)
 
-### Tarefas SPRINT's 1 e 2
+### Tarefas SPRINT's 1 e 2 +Bônus
 
 | Método | Rota | Descrição | Status de Sucesso |
 | :--- | :--- | :--- | :---: |

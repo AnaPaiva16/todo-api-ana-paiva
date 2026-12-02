@@ -31,6 +31,16 @@ async function criarCategoria(dados) {
   return await buscarCategoriaPorId(resultado.insertId);
 }
 
+// B2 - Alterar uma categoria (PUT)
+async function atualizarCategoria(id, dados) {
+  const [resultado] = await db.query(
+    "UPDATE categorias SET nome = ? WHERE id = ?",
+    [dados.nome, id]
+  );
+  if (resultado.affectedRows === 0) return null;
+  return await buscarCategoriaPorId(id);
+}
+
 // H07 - Apagar uma categoria (DELETE)
 async function deletarCategoria(id) {
   const [resultado] = await db.query("DELETE FROM categorias WHERE id = ?", [
@@ -44,5 +54,6 @@ module.exports = {
   listarCategorias,
   buscarCategoriaPorId,
   criarCategoria,
+  atualizarCategoria,
   deletarCategoria,
 };
