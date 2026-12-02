@@ -17,6 +17,12 @@ function tratarErros(err, req, res, next) {
       .json({ erro: "A categoria tem tarefas e nao pode ser apagada" });
     return;
   }
+  
+  // B3 - Categoria com nome duplicado
+  if (err.code === "ER_DUP_ENTRY") {
+    res.status(409).json({ erro: "Ja existe uma categoria com esse nome" });
+    return;
+  }
 
   // Erro padrao (500) fora dos ifs
   res.status(500).json({ erro: "Erro interno no servidor" });
